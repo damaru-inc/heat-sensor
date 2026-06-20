@@ -17,6 +17,6 @@
   },
   "homepage": "https://github.com/damaru-inc/heat-sensor#readme",
   "dependencies": {
-    "solclientjs": "^10.3.1"
+    "solclientjs": "^10.18.3"
   }
 }
